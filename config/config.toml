@@ -1,0 +1,6 @@
+hidraw_path = ""
+temp_unit = "C"
+bar_source = "temperature"
+interval_secs = 2
+hid_vid = "0x1A2C"
+hid_pid = "0x4D84"
